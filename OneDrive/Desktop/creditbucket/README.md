@@ -1,20 +1,20 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# CreditBucket
 
-# Run and deploy your AI Studio app
+A streamlined application for managing and analyzing credit-related data.
 
-This contains everything you need to run your app locally.
+## 🚀 Features
+* **Transaction Tracking:** Log and categorize credit usage.
+* **Limit Monitoring:** Keep an eye on credit utilization ratios.
+* **Data Visualization:** (Optional) View spending trends over time.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1tpaAvmqvA8uZAEjf8ng63FTti8GnJmLY
+## 🛠️ Tech Stack
+* **Language:** Python / JavaScript (Update based on your project)
+* **Database:** PostgreSQL / Prisma (Update based on your project)
+* **Frontend:** Next.js / React
 
-## Run Locally
+## 📦 Installation
 
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/ransa17/CreditBucket.git](https://github.com/ransa17/CreditBucket.git)
+   cd CreditBucket
